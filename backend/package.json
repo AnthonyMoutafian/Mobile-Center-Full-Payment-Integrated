@@ -1,0 +1,19 @@
+{
+  "name": "mobile-center-backend",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node dev.js",
+    "dev:backend": "node --watch server.js",
+    "build": "npm --prefix ../frontend run build -- --outDir ../backend/dist --emptyOutDir",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "mongodb": "7.5.0",
+    "stripe": "22.3.1"
+  }
+}
