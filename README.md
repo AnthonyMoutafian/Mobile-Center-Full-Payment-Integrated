@@ -27,5 +27,5 @@ I migrated the storefront from EJS to React and rebuilt the layout around reusab
 The backend checks stock and prices before creating a checkout session. It also handles repeated checkout requests and marks orders as paid after verifying a signed Stripe webhook.
 
 **Frontend** · React, React Router, Vite, CSS  
-**Backend** · Node.js, MongoDB  
+**Backend** · Express, Node.js, MongoDB  
 **Payments** · Stripe Checkout in test mode
