@@ -6,10 +6,10 @@
     "node": "24.x"
   },
   "scripts": {
-    "dev": "node init && node dev.js",
-    "dev:backend": "node init && node --watch server.js",
-    "build": "node init && npm --prefix ../frontend run build -- --outDir ../backend/dist --emptyOutDir",
-    "start": "node init && node server.js"
+    "dev": "node dev.js",
+    "dev:backend": "node --watch server.js",
+    "build": "npm --prefix ../frontend run build -- --outDir ../backend/dist --emptyOutDir",
+    "start": "node server.js"
   },
   "dependencies": {
     "bcryptjs": "3.0.3",
